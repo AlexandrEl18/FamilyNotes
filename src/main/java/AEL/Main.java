@@ -1,5 +1,4 @@
 package AEL;
-
 import AEL.front.Front;
 import AEL.front.LoginFront;
 import AEL.front.NotesFront;

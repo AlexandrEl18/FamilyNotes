@@ -1,5 +1,4 @@
 package AEL.front;
-
 import AEL.repository.NotesRepository;
 import AEL.session.UserSession;
 import javax.swing.*;

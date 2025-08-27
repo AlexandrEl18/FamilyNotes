@@ -1,6 +1,4 @@
 package AEL.session;
-
-
 import AEL.modal.User;
 
 public enum UserSession {

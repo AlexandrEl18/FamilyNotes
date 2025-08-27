@@ -1,6 +1,4 @@
 package AEL.front;
-
-
 import AEL.session.UserSession;
 
 public interface FtBase {

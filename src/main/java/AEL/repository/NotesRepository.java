@@ -1,6 +1,4 @@
 package AEL.repository;
-
-
 import java.util.List;
 
 public interface NotesRepository {
